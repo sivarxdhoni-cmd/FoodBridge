@@ -1,0 +1,17 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body { @apply bg-stone-50 text-stone-800 antialiased; }
+@layer components {
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 text-sm font-semibold transition active:scale-95 disabled:cursor-not-allowed disabled:opacity-50; }
+  .btn-primary { @apply btn bg-brand-500 text-white hover:bg-brand-600; }
+  .btn-secondary { @apply btn bg-white text-stone-700 ring-1 ring-stone-200 hover:bg-stone-100; }
+  .btn-green { @apply btn bg-leaf-600 text-white hover:bg-leaf-700; }
+  .card { @apply rounded-2xl bg-white shadow-sm ring-1 ring-stone-100; }
+  .input { @apply w-full rounded-xl border-0 bg-white px-3 py-2.5 text-sm ring-1 ring-stone-200 focus:outline-none focus:ring-2 focus:ring-brand-400; }
+  .chip { @apply inline-flex items-center gap-1 rounded-full px-3 py-1.5 text-xs font-semibold ring-1 ring-stone-200 bg-white text-stone-600 transition hover:bg-stone-100; }
+  .chip-active { @apply bg-brand-500 text-white ring-brand-500 hover:bg-brand-600; }
+}
+@keyframes pop { 0% { transform: scale(.9); opacity: 0 } 100% { transform: scale(1); opacity: 1 } }
+.pop { animation: pop .25s ease-out; }
